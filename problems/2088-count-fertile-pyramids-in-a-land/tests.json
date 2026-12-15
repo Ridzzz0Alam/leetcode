@@ -1,0 +1,52 @@
+{
+  "question_id": "2193",
+  "frontend_id": "2088",
+  "slug": "count-fertile-pyramids-in-a-land",
+  "title": "Count Fertile Pyramids in a Land",
+  "difficulty": "Hard",
+  "mode": "function",
+  "method": "countPyramids",
+  "params": [
+    {
+      "name": "grid",
+      "type": "integer[][]"
+    }
+  ],
+  "return_type": "integer",
+  "compare": "exact",
+  "tol": 1e-05,
+  "cases": [
+    {
+      "name": "Example 1",
+      "args": [
+        [
+          [0, 1, 1, 0],
+          [1, 1, 1, 1]
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "Example 2",
+      "args": [
+        [
+          [1, 1, 1],
+          [1, 1, 1]
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "name": "Example 3",
+      "args": [
+        [
+          [1, 1, 1, 1, 0],
+          [1, 1, 1, 1, 1],
+          [1, 1, 1, 1, 1],
+          [0, 1, 0, 0, 1]
+        ]
+      ],
+      "expected": 13
+    }
+  ]
+}

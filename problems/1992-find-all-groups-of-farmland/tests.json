@@ -1,0 +1,90 @@
+{
+  "question_id": "2103",
+  "frontend_id": "1992",
+  "slug": "find-all-groups-of-farmland",
+  "title": "Find All Groups of Farmland",
+  "difficulty": "Medium",
+  "mode": "function",
+  "method": "findFarmland",
+  "params": [
+    {
+      "name": "land",
+      "type": "integer[][]"
+    }
+  ],
+  "return_type": "integer[][]",
+  "compare": "unordered",
+  "tol": 1e-05,
+  "cases": [
+    {
+      "name": "Example 1",
+      "args": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Example 2",
+      "args": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Example 3",
+      "args": [
+        [
+          [
+            0
+          ]
+        ]
+      ],
+      "expected": []
+    }
+  ]
+}
