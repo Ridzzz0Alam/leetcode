@@ -172,7 +172,7 @@ def run_examples(prob_dir: Path) -> bool:
     cases = spec.get("cases") or []
     params = spec.get("params") or []
 
-    table = Table(title=f"Examples — {prob_dir.name} (compare={compare_mode})")
+    table = Table(title=f"Examples for {prob_dir.name} (compare={compare_mode})")
     table.add_column("Case", style="cyan")
     table.add_column("Status")
     table.add_column("Time", justify="right")

@@ -64,7 +64,7 @@ def _setup_question(
     )
     console.print(f"  Folder:   {prob_dir}")
     if not created_solution and not force:
-        console.print("  [yellow]solution.py already existed — kept untouched (use --force to reset).[/]")
+        console.print("  [yellow]solution.py already existed, so it was kept untouched (use --force to reset).[/]")
     if not scraped_ok:
         console.print(
             "  [yellow]Note:[/] Some expected outputs could not be scraped from HTML. "

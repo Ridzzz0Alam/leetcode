@@ -107,6 +107,7 @@ Run `lc -h` or `lc <command> -h` for the built-in help.
 - `lc.py` is the main command line script.
 - `lc_tool/` holds the API client, credential helper, problem scaffolder, test runner, and logger.
 - `problems/` stores one folder per problem (`README.md`, `solution.py`, `tests.json`, and an optional `brute.py`).
+- `study/` has DSA notes to revisit a topic: one file per topic (arrays, hashing, two pointers, sliding window, stacks, linked lists, binary search, trees, heaps, tries, backtracking, graphs, DP, greedy, and more). Start from `study/README.md`, which maps each LeetCode topic tag to its note.
 - `log.md` tracks the problems you have finished along with time spent and key ideas.
 
 ## Notes
