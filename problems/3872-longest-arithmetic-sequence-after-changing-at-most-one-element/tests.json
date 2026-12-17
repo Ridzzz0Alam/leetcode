@@ -1,0 +1,45 @@
+{
+  "question_id": "4230",
+  "frontend_id": "3872",
+  "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "difficulty": "Medium",
+  "mode": "function",
+  "method": "longestArithmetic",
+  "params": [
+    {
+      "name": "nums",
+      "type": "integer[]"
+    }
+  ],
+  "return_type": "integer",
+  "compare": "exact",
+  "tol": 1e-05,
+  "cases": [
+    {
+      "name": "Example 1",
+      "args": [
+        [
+          9,
+          7,
+          5,
+          10,
+          1
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "name": "Example 2",
+      "args": [
+        [
+          1,
+          2,
+          6,
+          7
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}
